@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<title>Multistream: stream once, go live everywhere</title>
+<meta name="description" content="Multistream is a free desktop app that sends your OBS stream to Twitch, YouTube, TikTok and Instagram at once, with one combined chat inside OBS.">
+</head><body>
+<header class="top"><div class="wrap"><img src="logo.svg" alt=""><a class="brand" href="index.html">Multistream</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<div class="wrap">
+<div class="hero">
+  <img src="logo.svg" alt="Multistream logo">
+  <h1>Stream once, go live everywhere.</h1>
+  <p>Multistream is a free desktop app that sends your OBS stream to Twitch, YouTube, TikTok and Instagram at the same time, and shows all your chats in one place inside OBS.</p>
+  <a class="btn" href="https://github.com/[YOUR-USERNAME]/[REPO]">Get the app on GitHub</a>
+  <a class="btn alt" href="#how">How it works</a>
+</div>
+
+<section>
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>One stream, many platforms</h3><p>OBS sends one stream to the app on your own computer, and the app forwards it to every platform you tick.</p></div>
+    <div class="card"><h3>Log in, set title and game</h3><p>Sign in to Twitch and YouTube once. The app sets your title (and your Twitch game) and fetches stream keys for you.</p></div>
+    <div class="card"><h3>Combined chat in OBS</h3><p>Messages from every platform appear in one list, each with its own platform badge, as a dock inside OBS.</p></div>
+    <div class="card"><h3>Runs on your computer</h3><p>No account with us, no cloud service. Your logins and keys stay on your machine.</p></div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <ol>
+    <li>Point OBS at the app's local address, <code>rtmp://127.0.0.1:1935/live</code>.</li>
+    <li>In the app, log in to Twitch and YouTube, enter a title, and tick your destinations.</li>
+    <li>Press Start in the app, then Start Streaming in OBS.</li>
+    <li>Add the chat page as a Custom Browser Dock in OBS to see every chat together.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>What each platform supports</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Platform</th><th>Login</th><th>Title / game</th><th>Stream key</th><th>Chat</th></tr>
+    <tr><td>Twitch</td><td>Yes</td><td>Title and game</td><td>Automatic</td><td>Yes</td></tr>
+    <tr><td>YouTube</td><td>Yes</td><td>Title, Gaming category</td><td>Automatic</td><td>Yes</td></tr>
+    <tr><td>TikTok</td><td>No</td><td>No</td><td>Paste it</td><td>Read-only (unofficial)</td></tr>
+    <tr><td>Instagram</td><td>No</td><td>No</td><td>Paste it</td><td>No</td></tr>
+  </table></div>
+  <p class="note">TikTok and Instagram do not offer public tools for these features, and TikTok and Instagram streaming require accounts that those platforms have enabled for it.</p>
+</section>
+
+<section>
+  <h2>Privacy first</h2>
+  <p>Multistream has no servers and collects nothing about you. When you log in to YouTube, the app uses Google's YouTube API Services only to create your broadcast and read your live chat. Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+</section>
+
+<section>
+  <p class="note">Multistream is an independent project. It is not affiliated with, endorsed by, or sponsored by Twitch, Google or YouTube, TikTok, Meta or Instagram, or OBS Project. All names and trademarks belong to their owners.</p>
+</section>
+</div>
+<footer><div class="wrap"><span>&copy; 2026 [YOUR NAME]</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://github.com/[YOUR-USERNAME]/[REPO]">GitHub</a></div></footer>
+</body></html>

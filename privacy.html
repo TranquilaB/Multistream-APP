@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><title>Privacy Policy | Multistream</title></head><body>
+<header class="top"><div class="wrap"><img src="logo.svg" alt=""><a class="brand" href="index.html">Multistream</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<div class="wrap"><main class="doc">
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: December 20, 2026</p>
+
+<p>Multistream ("the app") is a desktop application that runs on your own computer. It lets you send one OBS stream to several streaming platforms and view their chats together. This policy explains what information the app handles. The app is operated by [YOUR NAME] ("I", "me").</p>
+
+<h2>1. Short version</h2>
+<ul>
+  <li>I do not run any servers for the app. I do not collect, receive, store, sell or share your personal data.</li>
+  <li>Everything the app needs (logins, keys, settings) is stored in files on your own computer.</li>
+  <li>The app talks directly from your computer to Twitch, Google/YouTube, TikTok and Instagram, only as needed to do what you ask.</li>
+</ul>
+
+<h2>2. Information stored on your computer</h2>
+<p>The app saves the following in its own folder on your computer, in plain-text files (<code>config.json</code> and <code>tokens.json</code>):</p>
+<ul>
+  <li>The Twitch Client ID and Google Client ID and Secret you enter.</li>
+  <li>Login tokens that Twitch and Google give the app after you approve access, so you do not have to log in each time.</li>
+  <li>Your stream title, selected game, destinations, and any server URLs and stream keys you paste in (for example for TikTok and Instagram).</li>
+  <li>The TikTok username you enter to read your chat.</li>
+</ul>
+<p>I never see these files. You can delete them at any time to remove this information. Because they are not encrypted, keep your computer secure and do not share these files.</p>
+
+<h2>3. Chat messages</h2>
+<p>The app displays live chat messages (display names and message text) from your Twitch, YouTube and TikTok streams in a page that is served only to your own computer. The most recent messages are held in memory so the page can refresh, and are discarded when you close the app. Chat messages are not saved to disk and are not sent anywhere else.</p>
+
+<h2>4. Google and YouTube data</h2>
+<p>If you log in to YouTube, the app requests the Google permission <code>https://www.googleapis.com/auth/youtube</code>. It uses it only to:</p>
+<ul>
+  <li>create a live broadcast with the title and privacy setting you choose, and attach it to your stream key;</li>
+  <li>set the broadcast's category and description; and</li>
+  <li>read the live chat messages of that broadcast so they can be shown to you.</li>
+</ul>
+<p>This data stays on your computer. It is not transferred to me or to anyone else, is not used for advertising, and is not used to train any AI or machine-learning model. No person reads it.</p>
+<p>Multistream's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>Multistream uses YouTube API Services. By using the app you also agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies to your use of Google services. You can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>5. Twitch data</h2>
+<p>If you log in to Twitch, the app requests permission to update your channel's title and game, read your stream key, and read your chat (<code>channel:manage:broadcast</code>, <code>channel:read:stream_key</code>, <code>chat:read</code>). It uses these only for those purposes, on your computer. You can revoke access at <a href="https://www.twitch.tv/settings/connections">twitch.tv/settings/connections</a>.</p>
+
+<h2>6. Your video and audio</h2>
+<p>When you stream, your video and audio go from your computer directly to the platforms you selected. They are not routed through any server of mine. What each platform does with your stream is governed by that platform's own terms and privacy policy.</p>
+
+<h2>7. TikTok and Instagram</h2>
+<p>The app does not log in to TikTok or Instagram. You paste in server URLs and stream keys that those platforms give you. To show TikTok chat, the app connects to TikTok's public LIVE chat for the username you enter, using a third-party open-source library. It does not use your TikTok password.</p>
+
+<h2>8. Third-party services</h2>
+<p>The app communicates with Twitch, Google/YouTube, TikTok and Instagram (Meta). Their handling of your data is covered by their own privacy policies. I do not use analytics, advertising or tracking in the app. This website is hosted on GitHub Pages; GitHub may keep standard server logs of visits under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its own privacy statement</a>. This website sets no cookies of its own.</p>
+
+<h2>9. Deleting your data</h2>
+<p>To remove everything the app stores, delete <code>config.json</code> and <code>tokens.json</code> from the app's folder and revoke access on the Google and Twitch pages linked above. Since I hold no data about you, there is nothing for me to delete on my side.</p>
+
+<h2>10. Children</h2>
+<p>The app is not directed at children under 13 (or the minimum age in your country), and I do not knowingly collect information from anyone.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes, I will update the date at the top. Material changes to how the app uses Google data will be described here before they take effect.</p>
+
+<h2>12. Contact</h2>
+<p>Questions or requests: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a>.</p>
+</main></div>
+<footer><div class="wrap"><span>&copy; 2026 [YOUR NAME]</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://github.com/[YOUR-USERNAME]/[REPO]">GitHub</a></div></footer>
+</body></html>

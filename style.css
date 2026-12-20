@@ -1,0 +1,38 @@
+:root{--bg:#fbfaff;--fg:#1c1830;--muted:#625d78;--card:#ffffff;--line:#e4e0f2;--accent:#6d3df0;--accent-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0c1f;--fg:#efecfa;--muted:#a29dba;--card:#181331;--line:#2c2552;--accent:#9b78ff;--accent-fg:#0f0c1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px}
+header.top img{width:36px;height:36px;border-radius:9px}
+header.top a.brand{color:var(--fg);font-weight:700;text-decoration:none;font-size:18px}
+header.top nav{margin-left:auto;display:flex;gap:18px}
+header.top nav a{color:var(--muted);text-decoration:none}
+header.top nav a:hover{color:var(--fg)}
+.hero{text-align:center;padding:64px 0 40px}
+.hero img{width:120px;height:120px;border-radius:28px}
+.hero h1{font-size:clamp(32px,6vw,48px);line-height:1.15;margin:20px 0 12px}
+.hero p{color:var(--muted);font-size:19px;max-width:620px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line);margin-left:8px}
+section{padding:28px 0}
+h2{font-size:26px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted)}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
+th{color:var(--muted);font-weight:600}
+.note{color:var(--muted);font-size:14px}
+main.doc{padding:36px 0 56px}
+main.doc h1{font-size:34px;margin:0 0 4px}
+main.doc h2{font-size:21px;margin:30px 0 8px}
+main.doc .updated{color:var(--muted);margin:0 0 24px}
+main.doc li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
